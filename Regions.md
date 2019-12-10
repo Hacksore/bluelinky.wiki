@@ -1,4 +1,4 @@
-List of know regions and support
+List of known regions and support.
 
 | Region | Web Portal                                  | Mobile App | Supported |
 |--------|---------------------------------------------|------------|-----------|
