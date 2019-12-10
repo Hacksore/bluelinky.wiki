@@ -7,4 +7,4 @@ List of known regions and support.
 | CA     | https://mybluelink.ca/                      | Yes        | WIP       |
 | KR     | http://bluelink.hyundai.com/main/index.html | Yes        | No        |
 | AU     | https://www.myhyundai.com.au/               | Yes        | No        |
-| EU     | https://www.myhyundai.com.au/               | No?        | No        |
+| EU     | N/A                                         | No?        | No        |
