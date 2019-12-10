@@ -6,3 +6,4 @@ List of know regions and support
 | USA    | https://owners.hyundaiusa.com/              | Yes        | Yes       |
 | CA     | https://mybluelink.ca/                      | Yes        | WIP       |
 | KR     | http://bluelink.hyundai.com/main/index.html | Yes        | No        |
+| AU     | https://www.myhyundai.com.au/               | Yes        | No        |
