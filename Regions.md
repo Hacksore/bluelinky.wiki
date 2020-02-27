@@ -6,5 +6,5 @@ List of known regions and support.
 | USA        | https://owners.hyundaiusa.com/              | Yes        | Yes       |
 | CANADA     | https://mybluelink.ca/                      | Yes        | WIP       |
 | KOREA      | http://bluelink.hyundai.com/main/index.html | Yes        | No        |
-| AUSTRALIA  | https://www.myhyundai.com.au/               | Yes        | No        |
-| EUROPE     | N/A                                         | No?        | No        |
+| AUSTRALIA  | https://www.myhyundai.com.au/               | No         | No        |
+| EUROPE     | N/A                                         | Yes        | WIP        |
