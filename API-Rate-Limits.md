@@ -1,7 +1,7 @@
 | Region | Daily Limits | Per Action | Comments |
 |--------|--------------|------------|----------|
 | USA    | 30           | 10         |          |
-| CA     |              |            |          |
+| CA     | TBD             | TBD           | You must wait 90 seconds before vehicle commands         |
 | EU     | 200             |            |          |
 | KR     |              |            |          |
 
