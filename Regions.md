@@ -7,3 +7,4 @@ List of known regions and support.
 | KOREA      | [bluelink.hyundai.com](http://bluelink.hyundai.com/main/) | Yes        | No        |
 | AUSTRALIA  | https://www.myhyundai.com.au/               | Yes        | No        |
 | EUROPE     | N/A                                         | Yes        | Yes        |
+| CHINA      | N/A                                         | Yes        | Yes        |
